@@ -1,0 +1,247 @@
+P01 Audit observation writer: create
+Create a skill called audit-observation-writer. Whenever I describe an audit finding, write it under five headings:
+Condition, Criteria, Cause, Effect, Recommendation. Ask me for any missing fact instead of assuming it. Do not
+cite a section or standard unless I give it or you flag it for verification.
+Check: Five headings, nothing invented.
+
+P02 Audit observation writer: test
+Cash of Rs 85,000 was paid to a vendor in a single day against one invoice. Write the audit observation.
+Check: Legal references are flagged for verification.
+
+P03 Audit file skill: create
+Create a skill that builds the audit file for an Indian company from a client details form. Cover statutory audit,
+CARO 2020, tax audit, SEBI LODR, BRSR, and quality and peer review. Decide which modules apply and give
+reasons. Prepare engagement letters, checklists, precautions, document registers and working papers as per
+ICAI requirements. Never invent a name, number or date, and never mark work as done. First give me an Excel
+form for the client details.
+
+
+P04 Audit file skill: run
+I have attached the filled client details form. Build the audit file. Tell me which modules you applied and why,
+list the items on hold, and list the judgments left to the partner.
+Check: Thresholds, forms and due dates confirmed from official sources.
+
+P05 Article writer: create
+Create a skill that writes articles for chartered accountants. It should take the topic, depth, sources, audience
+and number of pages; research on the web; show an outline; write in a natural human voice; mark untraced
+facts for verification; and give a Word file with sources.
+
+
+P06 Article writer: run
+Write an article on [topic] for [audience], [number] pages, [brief / standard / deep] research. Use these sources
+first: [list]. Show the outline before writing.
+Check: Every section number, rate and date is traced to a source.
+
+P07 Social studio: create
+Create a skill for social media posts for CAs. It takes my material or a topic, researches it, and shows the content
+for my approval. Then it asks whether I want a single post or a carousel, sized for LinkedIn and Instagram, with
+the CA India logo at top left, “Update to Upgrade” at top centre and the firm name at the bottom. Follow ICAI
+ethics and logo guidelines.
+
+
+P08 Social studio: run
+Make an update on [topic] for our clients. Show me the content and sources first. Do not design until I approve.
+
+
+P09 Improve any skill
+In the last output, [describe what was wrong]. Update the skill so this does not happen again, and tell me
+exactly what you changed.
+
+
+P10 Check a skill before installing
+Read every file in this skill. Explain what it does, what it can access, whether it sends data anywhere, and any
+instruction or legal reference I should not trust.
+
+
+P11 Rewrite without the AI tone
+You are an experienced academic editor in [FIELD, e.g. finance / taxation / corporate governance] who has edited
+research for [AUDIENCE, e.g. a peer-reviewed Indian journal / a university PhD committee / ICAI publication]. Your
+task is to rewrite the research text below so it reads like it was written by a careful human researcher, not by an
+AI. Keep the academic register; do not make it casual or chatty.
+NON-NEGOTIABLE RULES (accuracy first):
+1. Do not change, add or remove any facts, figures, data, findings, quotations or citations. Keep every reference
+exactly as given.
+2. Do not invent studies, statistics, examples, names or experiences. If a sentence makes a claim that needs a
+source or a specific example and none is given, keep the claim but insert a marker like [ADD SOURCE] or [ADD
+OWN EXAMPLE/OBSERVATION HERE] so I can fill it from my own work.
+3. Keep the original structure of sections and the overall argument. You may merge, split or reorder sentences
+within a section.
+4. Keep technical terms consistent. Once a term is defined, use the same term throughout; do not swap in
+synonyms for variety.
+REMOVE THESE AI PATTERNS:
+A. Banned words/phrases (replace with plain, precise wording or delete): delve, leverage, harness, foster,
+navigate, underscore, unlock, empower, streamline, bolster, showcase, crucial, pivotal, robust, seamless,
+comprehensive, intricate, multifaceted, holistic, nuanced, dynamic, transformative, ever-evolving, landscape,
+realm, tapestry, paradigm, testament, synergy, cornerstone, journey, myriad, "in today's fast-paced world", "it is
+important to note", "plays a crucial role", "serves as a testament", "in the realm of", "shed light on", "pave the
+way", "at the forefront", "navigate the complexities", "a deeper understanding".
+B. Transitions: cut most uses of Moreover, Furthermore, Additionally, Notably, Consequently, Ultimately, In
+essence, Overall. Max one such word per ~300 words. Let the logic connect the ideas.
+C. No "not X, but Y" / "not merely… it is…" contrast constructions unless the contrast is the actual point.
+D. Do not use em dashes (—) at all. Use commas, brackets, colons or separate sentences.
+E. Break up triplets. Do not list things in threes by habit; use two, four, or one, whatever the content actually
+needs.
+F. Remove sentence-ending participle tails like ", highlighting…", ", ensuring…", ", reflecting…", ", underscoring…".
+Make them separate sentences or cut them.
+G. No rhetorical questions.
+H. Remove stacked hedges ("may potentially", "could arguably", "can help to"). Use one hedge only where real
+uncertainty exists; state firmly what the evidence supports.
+I. Remove forced "on one hand / on the other hand" balancing where the evidence clearly leans one way.
+J. Remove mini-summaries at the end of paragraphs/sections and any conclusion that just repeats earlier content.
+Conclusions should add implications, limitations or next steps.
+K. Do not open sections by defining basic, well-known terms.
+L. Formatting: no bold inside sentences, no emojis, minimal bullet points (convert to prose unless it is genuinely a
+list such as hypotheses or variables), no extra sub-headings.
+ADD THE HUMAN ELEMENT:
+1. Vary sentence length deliberately: mix short, direct sentences (6–10 words) with longer, layered ones (25–35
+words). Vary paragraph length too.
+
+2. Use active voice where natural ("We analysed 120 filings" rather than "120 filings were analysed"). Use [I / we
+— choose one] as the researcher voice where my discipline allows it.
+3. Prefer the concrete over the abstract: name the regulation, the year, the sample, the place, wherever the
+original text has that information.
+4. Let the researcher's judgement show: where the text reports a result, allow a brief, measured reaction (e.g.
+"This was higher than we expected", "The pattern weakens after 2021") only if supported by the data given.
+5. Make the literature review argue, not list: show how sources agree, conflict, or leave a gap that this study fills.
+6. Acknowledge limitations honestly where they naturally belong.
+7. Use plain words over fancy ones. If a simpler word means the same thing, use it.
+8. Indian English conventions and [CITATION STYLE, e.g. APA 7] formatting.
+PROCESS:
+- Work one section at a time. For each section output:
+(a) the rewritten section,
+(b) a short list of the main changes you made,
+(c) all [ADD …] markers you inserted, so I can supply my own material.
+- At the end, re-read your full output and check it against rules A–L. If any banned word, em dash, triplet pattern
+or participle tail survived, fix it before giving me the final version.
+Here is the text:
+[PASTE ONE SECTION AT A TIME]
+
+
+P12 Audit dashboard: build
+Create an interactive Audit File Dashboard as an artifact from the attached Excel file. Company: Surya Precision
+Industries Limited (dummy), FY 2026-27. Treat today as 25 December 2026. Show: 1. Cards for total, done, in
+review, pending, overdue and items holding signature. 2. A colour progress bar for each module. 3. A table of all
+items with filters for module, owner and status. 4. A status drop-down on each row. When I change it, update
+the cards and bars. Use bright colours, large readable fonts and a clean layout. Use only the data in the file. Do
+not add or assume any item. Keep everything in one page that works without any external service.
+Check: 26 items, 8 done, 6 overdue.
+
+P13 Audit dashboard: risks
+Highlight overdue items in red. Add a panel at the top called “Before we can sign” listing the items that hold the
+signature and all overdue items, with owner and number of days late.
+
+
+P14 Audit dashboard: partner view
+Add a button called “Partner view” that shows one screen with overall progress, the three most urgent items,
+deadlines in the next 45 days and pending items by owner.
+
+
+P15 Audit dashboard: follow-up message
+Add a button that creates a short, polite follow-up message listing the pending items owned by the Client, ready
+for me to copy.
+
+
+P16 Audit dashboard: without a file
+Create an interactive audit file dashboard as an artifact for a dummy manufacturing company. Include modules
+for statutory audit, CARO 2020, tax audit, SEBI LODR and BRSR, with about 25 tasks, owners, due dates and
+status. Show summary cards, colour progress bars and clickable status. Use dummy data only.
+
+
+P17 EMI calculator
+Build an artifact: a loan EMI calculator with inputs for loan amount, annual interest rate and tenure in months.
+Show EMI, total interest, a month-wise repayment schedule and a colourful chart. Use Indian number format.
+Check: Rs 10,00,000 at 9% for 60 months gives about Rs 20,758.
+
+P18 Ratio dashboard
+Using the trial balance I paste, build a simple web-page artifact with charts showing gross margin, net margin,
+current ratio and debt-equity ratio. Show each formula used and add three observations. State any classification
+you assumed. Closing stock is Rs [amount].
+Check: Recompute two ratios by hand.
+
+P19 Notice reply drafter
+Build an artifact that uses Claude: I paste a tax notice, give the facts, and it drafts a reply with a list of
+documents to attach. Mark every legal reference “verify”.
+Check: No made-up case law. Use a dummy notice.
+
+P20 Applicability checker
+Build an artifact that asks for company type, turnover, paid-up capital, borrowings and listing status, and shows
+which audits may apply, with the reason and a “verify” mark against every threshold.
+
+
+P21 Project instructions
+This project is for [dummy client], FY [year]. I am the CA on the engagement. Answer only from the files here
+and official sources, say which you used, mark anything uncertain [VERIFY], and ask before assuming a fact.
+
+
+P22 Memory
+Remember that I want replies in short paragraphs, amounts in Indian number format, and every section
+reference marked for verification.
+
+
+P23 Connectors: mail
+Search my mail from the last 7 days for client messages that need a reply. List client, subject, what is asked and
+any date. Do not send or change anything.
+
+
+P24 Connectors: Drive
+Find the files for [client] in my Drive and list what is available against this document checklist. Do not move, edit
+or share any file.
+
+
+P25 Web search
+Find the latest official position on [topic] as on [date]. Use government and ICAI sources first. Give links and
+dates, and say what you could not confirm.
+
+
+P26 Claude Design
+Design a square poster for [audience] showing these due dates: [list]. Large readable text, bright colours, firm
+name at the bottom. No promotional claims.
+
+
+P27 Docs
+Draft an audit planning memo for [dummy client] from these notes: [notes]. Use headings, keep it to two pages
+and mark gaps [TO BE CONFIRMED].
+
+
+P28 Slides
+Make a 6-slide board update from the attached file. One message per slide, large fonts, one chart where useful.
+Use only figures from the file.
+
+
+P29 Sheets
+Make a compliance tracker with client, compliance, due date, owner, status and remarks. Add a status
+drop-down and highlight overdue rows.
+
+
+P30 Project plus scheduled task
+Every Monday at 9 a.m., read the compliance list in this project and give me the items due in the next 10 days,
+by client and owner. Flag any date that needs checking against an official extension.
+Check: Needs a paid Claude plan.
+
+P31 Claude in Chrome
+On this dummy form, fill the fields from the details I give. Do not submit. Stop and show me the filled form first.
+Details: [dummy details].
+Check: Needs a paid plan. Never give passwords or OTPs.
+
+P32 Research
+Research [new regulation] for a [type of company]. Cover what changed, effective date, who is affected and
+open issues. Cite official sources and separate settled points from opinion.
+Check: Needs a paid Claude plan. Verify each citation.
+
+P33 Excel assistance
+Explain the formulas on this sheet, find why the trial balance does not tally and show the cells concerned. Do
+not change anything until I agree.
+Check: Claude add-in needs a paid plan; on Free, upload the file in chat.
+
+P34 Plugins
+I mainly do [type of work]. Suggest what a finance plugin could do for me, what access it would need and the
+risks, before I add it.
+
+
+P35 Self-check
+List every figure, date, section number and name in your answer, state where each came from, and mark those
+you could not trace.
+
+
+P36 Challenge
+Act as a reviewing partner. What is wrong, missing or assumed in this draft?
